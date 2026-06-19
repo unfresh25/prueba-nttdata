@@ -1,0 +1,292 @@
+[
+  {
+    "id": "global",
+    "topic": "Tendencia global",
+    "text": "El consumo doméstico mundial pasó de 1.17B en 1990 a 3.00B en 2019 (CAGR 3.30%). Forecast Prophet 2025: 3.62B."
+  },
+  {
+    "id": "Angola",
+    "topic": "Mercado Angola",
+    "text": "Angola consume café Robusta/Arabica. CAGR 1.41%, volatilidad 37.02%, consumo 2019/20 1.8M, acumulado 0.05 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Bolivia (Plurinational State of)",
+    "topic": "Mercado Bolivia (Plurinational State of)",
+    "text": "Bolivia (Plurinational State of) consume café Arabica. CAGR 3.12%, volatilidad 3.56%, consumo 2019/20 3.7M, acumulado 0.08 B. Segmento: en crecimiento (3-6%)."
+  },
+  {
+    "id": "Brazil",
+    "topic": "Mercado Brazil",
+    "text": "Brazil consume café Arabica/Robusta. CAGR 3.46%, volatilidad 2.22%, consumo 2019/20 1320.0M, acumulado 27.82 B. Segmento: en crecimiento (3-6%)."
+  },
+  {
+    "id": "Burundi",
+    "topic": "Mercado Burundi",
+    "text": "Burundi consume café Arabica/Robusta. CAGR 0.0%, volatilidad 10.19%, consumo 2019/20 0.1M, acumulado 0.00 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Ecuador",
+    "topic": "Mercado Ecuador",
+    "text": "Ecuador consume café Arabica/Robusta. CAGR -2.9%, volatilidad 6.87%, consumo 2019/20 8.9M, acumulado 0.38 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Indonesia",
+    "topic": "Mercado Indonesia",
+    "text": "Indonesia consume café Robusta/Arabica. CAGR 4.78%, volatilidad 6.77%, consumo 2019/20 288.4M, acumulado 4.92 B. Segmento: en crecimiento (3-6%)."
+  },
+  {
+    "id": "Madagascar",
+    "topic": "Mercado Madagascar",
+    "text": "Madagascar consume café Robusta. CAGR 0.24%, volatilidad 27.57%, consumo 2019/20 22.5M, acumulado 0.59 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Malawi",
+    "topic": "Mercado Malawi",
+    "text": "Malawi consume café Arabica. CAGR -2.36%, volatilidad 9.12%, consumo 2019/20 0.1M, acumulado 0.00 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Papua New Guinea",
+    "topic": "Mercado Papua New Guinea",
+    "text": "Papua New Guinea consume café Arabica/Robusta. CAGR -1.39%, volatilidad 23.94%, consumo 2019/20 0.1M, acumulado 0.00 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Paraguay",
+    "topic": "Mercado Paraguay",
+    "text": "Paraguay consume café Arabica. CAGR 1.0%, volatilidad 6.08%, consumo 2019/20 1.2M, acumulado 0.04 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Peru",
+    "topic": "Mercado Peru",
+    "text": "Peru consume café Arabica. CAGR 0.95%, volatilidad 3.13%, consumo 2019/20 15.0M, acumulado 0.40 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Rwanda",
+    "topic": "Mercado Rwanda",
+    "text": "Rwanda consume café Arabica. CAGR 0.0%, volatilidad 54.27%, consumo 2019/20 0.1M, acumulado 0.00 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Zimbabwe",
+    "topic": "Mercado Zimbabwe",
+    "text": "Zimbabwe consume café Arabica. CAGR -2.36%, volatilidad 8.08%, consumo 2019/20 0.2M, acumulado 0.01 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Congo",
+    "topic": "Mercado Congo",
+    "text": "Congo consume café Robusta. CAGR 0.0%, volatilidad 3.1%, consumo 2019/20 0.2M, acumulado 0.01 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Cuba",
+    "topic": "Mercado Cuba",
+    "text": "Cuba consume café Arabica. CAGR 0.05%, volatilidad 2.33%, consumo 2019/20 13.0M, acumulado 0.38 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Dominican Republic",
+    "topic": "Mercado Dominican Republic",
+    "text": "Dominican Republic consume café Arabica/Robusta. CAGR 0.57%, volatilidad 2.93%, consumo 2019/20 22.6M, acumulado 0.64 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Haiti",
+    "topic": "Mercado Haiti",
+    "text": "Haiti consume café Arabica. CAGR 1.56%, volatilidad 9.11%, consumo 2019/20 20.7M, acumulado 0.60 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Philippines",
+    "topic": "Mercado Philippines",
+    "text": "Philippines consume café Robusta/Arabica. CAGR 5.33%, volatilidad 11.64%, consumo 2019/20 195.0M, acumulado 2.81 B. Segmento: en crecimiento (3-6%)."
+  },
+  {
+    "id": "Tanzania",
+    "topic": "Mercado Tanzania",
+    "text": "Tanzania consume café Arabica/Robusta. CAGR 11.54%, volatilidad 82.78%, consumo 2019/20 5.7M, acumulado 0.08 B. Segmento: emergente fuerte (>6%)."
+  },
+  {
+    "id": "Zambia",
+    "topic": "Mercado Zambia",
+    "text": "Zambia consume café Arabica. CAGR -100.0%, volatilidad 31.08%, consumo 2019/20 0.0M, acumulado 0.00 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Cameroon",
+    "topic": "Mercado Cameroon",
+    "text": "Cameroon consume café Robusta/Arabica. CAGR -0.27%, volatilidad 6.21%, consumo 2019/20 4.6M, acumulado 0.14 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Central African Republic",
+    "topic": "Mercado Central African Republic",
+    "text": "Central African Republic consume café Robusta. CAGR -1.15%, volatilidad 31.18%, consumo 2019/20 1.2M, acumulado 0.02 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Colombia",
+    "topic": "Mercado Colombia",
+    "text": "Colombia consume café Arabica. CAGR 1.72%, volatilidad 3.64%, consumo 2019/20 121.5M, acumulado 2.54 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Costa Rica",
+    "topic": "Mercado Costa Rica",
+    "text": "Costa Rica consume café Arabica. CAGR -0.22%, volatilidad 12.08%, consumo 2019/20 21.1M, acumulado 0.67 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Côte d'Ivoire",
+    "topic": "Mercado Côte d'Ivoire",
+    "text": "Côte d'Ivoire consume café Robusta. CAGR 6.58%, volatilidad 97.31%, consumo 2019/20 19.0M, acumulado 0.41 B. Segmento: emergente fuerte (>6%)."
+  },
+  {
+    "id": "Democratic Republic of Congo",
+    "topic": "Mercado Democratic Republic of Congo",
+    "text": "Democratic Republic of Congo consume café Robusta/Arabica. CAGR -0.03%, volatilidad 0.18%, consumo 2019/20 11.9M, acumulado 0.36 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "El Salvador",
+    "topic": "Mercado El Salvador",
+    "text": "El Salvador consume café Arabica. CAGR 1.68%, volatilidad 10.63%, consumo 2019/20 17.5M, acumulado 0.42 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Ethiopia",
+    "topic": "Mercado Ethiopia",
+    "text": "Ethiopia consume café Arabica. CAGR 4.04%, volatilidad 1.63%, consumo 2019/20 226.9M, acumulado 4.54 B. Segmento: en crecimiento (3-6%)."
+  },
+  {
+    "id": "Gabon",
+    "topic": "Mercado Gabon",
+    "text": "Gabon consume café Robusta. CAGR -4.13%, volatilidad 54.49%, consumo 2019/20 0.0M, acumulado 0.00 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Ghana",
+    "topic": "Mercado Ghana",
+    "text": "Ghana consume café Robusta. CAGR -7.11%, volatilidad 32.92%, consumo 2019/20 0.1M, acumulado 0.01 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Guatemala",
+    "topic": "Mercado Guatemala",
+    "text": "Guatemala consume café Arabica/Robusta. CAGR 0.94%, volatilidad 2.82%, consumo 2019/20 23.6M, acumulado 0.59 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Guinea",
+    "topic": "Mercado Guinea",
+    "text": "Guinea consume café Robusta. CAGR 2.42%, volatilidad 30.26%, consumo 2019/20 3.0M, acumulado 0.09 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Guyana",
+    "topic": "Mercado Guyana",
+    "text": "Guyana consume café Robusta. CAGR 2.97%, volatilidad 29.66%, consumo 2019/20 0.5M, acumulado 0.01 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Honduras",
+    "topic": "Mercado Honduras",
+    "text": "Honduras consume café Arabica. CAGR 2.16%, volatilidad 13.77%, consumo 2019/20 21.0M, acumulado 0.47 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "India",
+    "topic": "Mercado India",
+    "text": "India consume café Robusta/Arabica. CAGR 1.65%, volatilidad 3.56%, consumo 2019/20 87.0M, acumulado 2.09 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Jamaica",
+    "topic": "Mercado Jamaica",
+    "text": "Jamaica consume café Arabica. CAGR 0.87%, volatilidad 22.1%, consumo 2019/20 0.5M, acumulado 0.02 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Kenya",
+    "topic": "Mercado Kenya",
+    "text": "Kenya consume café Arabica. CAGR 1.24%, volatilidad 3.04%, consumo 2019/20 4.3M, acumulado 0.10 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Lao People's Democratic Republic",
+    "topic": "Mercado Lao People's Democratic Republic",
+    "text": "Lao People's Democratic Republic consume café Robusta. CAGR -0.04%, volatilidad 11.5%, consumo 2019/20 9.4M, acumulado 0.16 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Liberia",
+    "topic": "Mercado Liberia",
+    "text": "Liberia consume café Robusta. CAGR 1.78%, volatilidad 12.16%, consumo 2019/20 0.3M, acumulado 0.01 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Mexico",
+    "topic": "Mercado Mexico",
+    "text": "Mexico consume café Arabica/Robusta. CAGR 1.98%, volatilidad 7.89%, consumo 2019/20 145.5M, acumulado 3.19 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Nicaragua",
+    "topic": "Mercado Nicaragua",
+    "text": "Nicaragua consume café Arabica. CAGR 6.48%, volatilidad 58.24%, consumo 2019/20 12.6M, acumulado 0.30 B. Segmento: emergente fuerte (>6%)."
+  },
+  {
+    "id": "Nigeria",
+    "topic": "Mercado Nigeria",
+    "text": "Nigeria consume café Robusta. CAGR 1.3%, volatilidad 5.82%, consumo 2019/20 2.4M, acumulado 0.07 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Panama",
+    "topic": "Mercado Panama",
+    "text": "Panama consume café Arabica. CAGR 0.21%, volatilidad 4.38%, consumo 2019/20 4.0M, acumulado 0.12 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Sierra Leone",
+    "topic": "Mercado Sierra Leone",
+    "text": "Sierra Leone consume café Robusta. CAGR -2.01%, volatilidad 15.5%, consumo 2019/20 0.3M, acumulado 0.01 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Sri Lanka",
+    "topic": "Mercado Sri Lanka",
+    "text": "Sri Lanka consume café Robusta/Arabica. CAGR -2.2%, volatilidad 15.5%, consumo 2019/20 2.1M, acumulado 0.06 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Thailand",
+    "topic": "Mercado Thailand",
+    "text": "Thailand consume café Robusta/Arabica. CAGR 7.17%, volatilidad 12.47%, consumo 2019/20 84.0M, acumulado 1.25 B. Segmento: emergente fuerte (>6%)."
+  },
+  {
+    "id": "Togo",
+    "topic": "Mercado Togo",
+    "text": "Togo consume café Robusta. CAGR -4.54%, volatilidad 25.55%, consumo 2019/20 0.0M, acumulado 0.00 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "Trinidad & Tobago",
+    "topic": "Mercado Trinidad & Tobago",
+    "text": "Trinidad & Tobago consume café Robusta. CAGR 0.77%, volatilidad 11.99%, consumo 2019/20 0.6M, acumulado 0.02 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Uganda",
+    "topic": "Mercado Uganda",
+    "text": "Uganda consume café Robusta/Arabica. CAGR 4.54%, volatilidad 6.7%, consumo 2019/20 15.2M, acumulado 0.28 B. Segmento: en crecimiento (3-6%)."
+  },
+  {
+    "id": "Venezuela",
+    "topic": "Mercado Venezuela",
+    "text": "Venezuela consume café Arabica. CAGR 1.7%, volatilidad 4.4%, consumo 2019/20 76.5M, acumulado 2.39 B. Segmento: plano (0-3%)."
+  },
+  {
+    "id": "Viet Nam",
+    "topic": "Mercado Viet Nam",
+    "text": "Viet Nam consume café Robusta/Arabica. CAGR 10.41%, volatilidad 10.24%, consumo 2019/20 159.0M, acumulado 1.92 B. Segmento: emergente fuerte (>6%)."
+  },
+  {
+    "id": "Yemen",
+    "topic": "Mercado Yemen",
+    "text": "Yemen consume café Arabica. CAGR -5.02%, volatilidad 7.29%, consumo 2019/20 3.8M, acumulado 0.12 B. Segmento: en caída (<0%)."
+  },
+  {
+    "id": "fc_Brazil",
+    "topic": "Forecast Brazil",
+    "text": "Prophet para Brazil: MAPE 1.1%, RMSE 17.3M (test 2016-2019)."
+  },
+  {
+    "id": "fc_Indonesia",
+    "topic": "Forecast Indonesia",
+    "text": "Prophet para Indonesia: MAPE 6.5%, RMSE 21.3M (test 2016-2019)."
+  },
+  {
+    "id": "fc_Ethiopia",
+    "topic": "Forecast Ethiopia",
+    "text": "Prophet para Ethiopia: MAPE 0.4%, RMSE 0.9M (test 2016-2019)."
+  },
+  {
+    "id": "fc_Mexico",
+    "topic": "Forecast Mexico",
+    "text": "Prophet para Mexico: MAPE 5.6%, RMSE 8.3M (test 2016-2019)."
+  },
+  {
+    "id": "fc_Colombia",
+    "topic": "Forecast Colombia",
+    "text": "Prophet para Colombia: MAPE 5.0%, RMSE 6.3M (test 2016-2019)."
+  }
+]
